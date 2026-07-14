@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 440" font-family="-apple-system,'PingFang SC','Microsoft YaHei',Segoe UI,Roboto,sans-serif">
+  <rect x="0" y="0" width="1400" height="440" rx="24" fill="#F7F5F0"/>
+  <text x="700" y="60" text-anchor="middle" font-size="30" font-weight="700" fill="#2B2B2B">lab305-deploy · 工作流程</text>
+  <text x="700" y="94" text-anchor="middle" font-size="16" fill="#8A8A8A">多个 Web 应用部署进同一个长期 Zeabur 项目，统一域名按路径分发</text>
+
+  <g>
+    <rect x="60" y="150" width="240" height="150" rx="16" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+    <text x="180" y="200" text-anchor="middle" font-size="19" font-weight="600" fill="#2B2B2B">① 本地多个应用</text>
+    <text x="180" y="235" text-anchor="middle" font-size="15" fill="#646A73">app-a · app-b</text>
+    <text x="180" y="260" text-anchor="middle" font-size="15" fill="#646A73">app-c …</text>
+  </g>
+  <g stroke="#BBBFC4" stroke-width="2.5" fill="none"><path d="M300 225 H368" marker-end="url(#a)"/></g>
+
+  <g>
+    <rect x="383" y="150" width="240" height="150" rx="16" fill="#FFFFFF" stroke="#6D5AE0" stroke-width="2"/>
+    <text x="503" y="200" text-anchor="middle" font-size="19" font-weight="600" fill="#2B2B2B">② lab305 deploy</text>
+    <text x="503" y="235" text-anchor="middle" font-size="15" fill="#646A73">各自一个 Service</text>
+    <text x="503" y="260" text-anchor="middle" font-size="15" fill="#646A73">进同一 Project</text>
+  </g>
+  <g stroke="#BBBFC4" stroke-width="2.5" fill="none"><path d="M623 225 H691" marker-end="url(#a)"/></g>
+
+  <g>
+    <rect x="706" y="150" width="240" height="150" rx="16" fill="#FFFFFF" stroke="#6D5AE0" stroke-width="2"/>
+    <text x="826" y="200" text-anchor="middle" font-size="19" font-weight="600" fill="#2B2B2B">③ Caddy Router</text>
+    <text x="826" y="235" text-anchor="middle" font-size="15" fill="#646A73">按路径前缀反代</text>
+    <text x="826" y="260" text-anchor="middle" font-size="15" fill="#646A73">/a /b /c</text>
+  </g>
+  <g stroke="#BBBFC4" stroke-width="2.5" fill="none"><path d="M946 225 H1014" marker-end="url(#a)"/></g>
+
+  <g>
+    <rect x="1029" y="150" width="305" height="150" rx="16" fill="#F0EDFC" stroke="#6D5AE0" stroke-width="2"/>
+    <text x="1181" y="200" text-anchor="middle" font-size="19" font-weight="600" fill="#4B3F9E">④ 统一域名</text>
+    <text x="1181" y="235" text-anchor="middle" font-size="15" fill="#5B4FB0">one-domain / &lt;slug&gt; /</text>
+    <text x="1181" y="260" text-anchor="middle" font-size="15" fill="#5B4FB0">一个域名管全部</text>
+  </g>
+
+  <text x="700" y="370" text-anchor="middle" font-size="14" fill="#A8A29A">Codex + Claude 双端 plugin · 真实基建 ID 存本地 ~/.config/lab305，不进公开仓库</text>
+
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#BBBFC4"/>
+    </marker>
+  </defs>
+</svg>

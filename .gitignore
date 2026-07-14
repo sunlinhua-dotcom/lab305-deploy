@@ -1,0 +1,27 @@
+# Local Lab305 runtime state (real server/project/service IDs live in
+# ~/.config/lab305/config.json, which is outside this repo and never committed)
+.lab305/
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Worktrees and OS files
+.worktrees/
+.DS_Store
+
+# Backups
+*.bak
+*.opensource-bak
+

@@ -1,0 +1,16 @@
+{
+  "name": "lab305",
+  "owner": {
+    "name": "Lab305"
+  },
+  "metadata": {
+    "description": "Lab305 本机部署 Skills"
+  },
+  "plugins": [
+    {
+      "name": "lab305-deploy",
+      "source": "./plugins/lab305-deploy",
+      "description": "把多个应用部署到同一 Zeabur Project 和单域名路径。"
+    }
+  ]
+}

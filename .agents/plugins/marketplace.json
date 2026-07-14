@@ -1,0 +1,20 @@
+{
+  "name": "lab305",
+  "interface": {
+    "displayName": "Lab305 Local Skills"
+  },
+  "plugins": [
+    {
+      "name": "lab305-deploy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lab305-deploy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

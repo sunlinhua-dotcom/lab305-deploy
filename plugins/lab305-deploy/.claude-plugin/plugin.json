@@ -1,0 +1,10 @@
+{
+  "name": "lab305-deploy",
+  "description": "把多个临时应用安全部署到同一个 Zeabur Project，并通过单域名路径统一访问。",
+  "version": "0.1.1",
+  "author": {
+    "name": "Lab305"
+  },
+  "license": "MIT",
+  "keywords": ["zeabur", "deployment", "caddy", "path-routing", "lab305"]
+}

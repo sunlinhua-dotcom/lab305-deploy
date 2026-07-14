@@ -1,0 +1,22 @@
+{
+  "name": "lab305-deploy",
+  "version": "0.1.1",
+  "description": "把多个临时应用安全部署到同一个 Zeabur Project，并通过单域名路径统一访问。",
+  "license": "MIT",
+  "keywords": ["zeabur", "deployment", "caddy", "path-routing", "lab305"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Lab305 Deploy",
+    "shortDescription": "单项目、单域名路径部署到 Zeabur",
+    "longDescription": "识别常见 Web 框架，复用 <YOUR_SERVER_NAME> 上的 Lab305 Project，将每个应用作为独立 Service 部署，并由 Caddy router 统一映射到 /<slug>/。",
+    "developerName": "Lab305",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "把当前项目部署到 Lab305，并给我一个统一域名下的访问路径。",
+      "检查当前项目是否适合放在 Lab305 的子路径下。",
+      "更新这个已部署的 Lab305 应用，不要创建重复 Service。"
+    ],
+    "brandColor": "#6EE7B7"
+  }
+}
